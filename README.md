@@ -1,4 +1,4 @@
-# CloudOps AI — Intelligent Website & Infrastructure Monitoring Platform
+# OpsInsight AI — Intelligent Infrastructure Monitoring & Incident Triage
 
 End-to-end observability, anomaly detection, containerization, CI/CD, and hardened server deployment built to practice production DevOps engineering workflows.
 
